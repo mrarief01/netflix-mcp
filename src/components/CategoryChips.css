@@ -1,0 +1,39 @@
+.chips-container {
+  display: flex;
+  overflow-x: auto;
+  padding: 8px 16px;
+  background-color: #141414;
+  position: sticky;
+  top: 84px; /* below status bar+header */
+  z-index: 5;
+}
+
+.chip {
+  flex-shrink: 0;
+  padding: 4px 12px;
+  margin-right: 8px;
+  border-radius: 30px;
+  border: 1px solid #737373;
+  background-color: transparent;
+  color: #737373;
+  font-size: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.chip.active {
+  background-color: #efefef;
+  border-color: transparent;
+  color: #000;
+}
+
+.chip-icon {
+  display: inline-block;
+  font-size: 10px;
+}
+.chip.active {
+  background-color: #e50914;
+}

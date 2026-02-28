@@ -1,4 +1,14 @@
-# Getting Started with Create React App
+# Netflix Moments Clone
+
+A simple React mobile-style interface inspired by a Netflix-like design. Features a status bar, fixed header, **sticky category chips**, vertical moment cards (with optional video preview and action controls), and a bottom navigation bar.
+
+## Development
+
+To get started:
+
+1. Install dependencies with `npm install`.
+2. Run `npm start` to launch the dev server on localhost:3000.
+3. Modify components under `src/components` to adapt the design.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
